@@ -11,6 +11,7 @@ import { Poll } from "./models/Poll.js";
 //  Config 
 const PORT = Number(process.env.PORT || 3001);
 const CORS_ORIGINS = (process.env.CORS_ORIGINS || "http://localhost:5173,http://localhost:3000")
+
   .split(",")
   .map(s => s.trim());
 
