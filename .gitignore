@@ -1,0 +1,14 @@
+
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+dist/
+build/
+
+*.env
+backend/.env
+client/.env
+
+.DS_Store
